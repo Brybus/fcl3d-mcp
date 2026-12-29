@@ -1,0 +1,23 @@
+{
+  "name": "fcl3d-mcp",
+  "version": "1.1.0",
+  "description": "Official FCL 3D thin-shell Skill and Remote MCP connector for deterministic 3D shipping container, semi-trailer, and 2-stage pallet load planning (20GP/40GP/40HQ/45HQ/40RH, US 53ft, EU 13.6m, EUR1/ISO2/US GMA/JIS T11).",
+  "author": {
+    "name": "FCL 3D",
+    "url": "https://fcl3d.com",
+    "email": "support@fcl3d.com"
+  },
+  "homepage": "https://fcl3d.com/about.html",
+  "repository": "https://github.com/Brybus/fcl3d-mcp",
+  "license": "MIT",
+  "skills": [
+    "./skills/fcl3d-container-loading",
+    "./SKILL.md"
+  ],
+  "mcpServers": {
+    "fcl3d": {
+      "type": "http",
+      "url": "https://mcp.fcl3d.com/mcp"
+    }
+  }
+}
