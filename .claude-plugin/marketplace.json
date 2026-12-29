@@ -1,0 +1,34 @@
+{
+  "name": "fcl3d-official",
+  "owner": {
+    "name": "FCL 3D",
+    "url": "https://fcl3d.com",
+    "email": "support@fcl3d.com"
+  },
+  "metadata": {
+    "description": "Official FCL 3D thin-shell plugin, Agent Skill, and Remote Streamable HTTP MCP connector for deterministic 3D container, semi-trailer, and 2-stage pallet load planning.",
+    "version": "1.1.0",
+    "homepage": "https://fcl3d.com",
+    "repository": "https://github.com/Brybus/fcl3d-mcp"
+  },
+  "plugins": [
+    {
+      "name": "fcl3d-mcp",
+      "source": "./",
+      "description": "Deterministic 3D shipping container (20GP/40GP/40HQ/45HQ/40RH), semi-trailer (US 53ft/EU 13.6m), and 2-stage pallet (EUR1/ISO2/US GMA/JIS T11) loading via FCL 3D Remote MCP — 0 LLM tokens, 12-point physics audit, and interactive 3D share links.",
+      "version": "1.1.0",
+      "category": "logistics",
+      "keywords": [
+        "mcp",
+        "container-loading",
+        "3d-bin-packing",
+        "freight-forwarding",
+        "supply-chain",
+        "40hq",
+        "lcl-vs-fcl",
+        "palletization",
+        "jis-t11"
+      ]
+    }
+  ]
+}
