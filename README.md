@@ -1,5 +1,7 @@
 # FCL 3D — Deterministic 3D Container Loading MCP Server & AI Agent Skill
 
+**English** | [简体中文](./README.zh-CN.md)
+
 [![Website](https://img.shields.io/badge/Web_Workbench-fcl3d.com-2563eb)](https://fcl3d.com)
 [![Remote MCP](https://img.shields.io/badge/Remote_MCP-Streamable_HTTP-0f766e)](https://mcp.fcl3d.com/mcp)
 [![Claude Code Plugin](https://img.shields.io/badge/Claude_Code-Plugin_Ready-7c3aed)](#install-in-claude-code-codex-cursor-and-ai-agents)
@@ -175,7 +177,7 @@ No. Inside the web workbench at [fcl3d.com](https://fcl3d.com/), Excel/CSV parsi
 
 | Plan | Price (USD) | Highlights |
 |---|---|---|
-| **Free Experience** | `$0` | Browser-local 3D packing (1 container / up to 3 SKUs), `40HQ` door clearance, LCL vs. FCL preview, read-only share links |
+| **Free Experience** | `$0` | Browser-local 3D packing (1 container / up to 3 SKUs), basic 3-sheet `.xlsx` trial, `40HQ` door clearance, LCL vs. FCL preview, read-only share links |
 | **Report Pack** | `$9.99` one-time | `5` watermark-free bilingual 4-page PDF & 3-sheet `.xlsx` exports, no auto-renewal |
 | **Pro Subscription** | `$29/mo` or `$249/yr` (save 28%) | Unlimited white-label PDF & 3-sheet `.xlsx`, 40RH reefer, US 53ft / EU 13.6m trailers, 2-stage pallets (`EUR1`/`ISO2`/`US GMA`/`JIS T11`), hosted API/MCP |
 | **Pro One-Time Pass** | `$35 / 30 days` or `$279 / 365 days` | Full Pro features with fixed term & zero auto-renewal (Alipay & major cards supported via Creem) |
