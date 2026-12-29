@@ -1,0 +1,34 @@
+{
+  "name": "fcl3d-mcp",
+  "version": "1.1.0",
+  "description": "Official thin-shell Agent Skill, Claude Code plugin, and zero-dependency Remote MCP CLI client for FCL 3D deterministic 3D container, semi-trailer, and 2-stage pallet loading.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://fcl3d.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Brybus/fcl3d-mcp.git"
+  },
+  "bin": {
+    "fcl3d": "./scripts/client.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "claude-code-plugin",
+    "agent-skill",
+    "container-loading",
+    "3d-bin-packing",
+    "freight-forwarding",
+    "supply-chain",
+    "logistics",
+    "40hq",
+    "fcl",
+    "lcl",
+    "palletization",
+    "jis-t11"
+  ]
+}
