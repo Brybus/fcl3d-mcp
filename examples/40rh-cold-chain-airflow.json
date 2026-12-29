@@ -1,0 +1,20 @@
+{
+  "space": "40RH",
+  "objective": "weight_balance_first",
+  "road_limit_24t": true,
+  "lang": "en",
+  "items": [
+    {
+      "sku": "COLD-PRODUCE-60",
+      "name": "Ventilated Cold-Chain Carton (40RH 150mm front & top airflow margins)",
+      "length_mm": 600,
+      "width_mm": 400,
+      "height_mm": 350,
+      "weight_kg": 16,
+      "qty": 480,
+      "allow_rotate": ["yaw"],
+      "stackable": true,
+      "max_layers": 6
+    }
+  ]
+}
