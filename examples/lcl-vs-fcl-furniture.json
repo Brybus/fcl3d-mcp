@@ -1,0 +1,44 @@
+{
+  "spaces": ["20GP", "40GP", "40HQ"],
+  "objective": "stability_first",
+  "road_limit_24t": true,
+  "lang": "en",
+  "items": [
+    {
+      "sku": "CAB-120",
+      "name": "Flat-Pack Export Cabinet",
+      "length_mm": 1200,
+      "width_mm": 700,
+      "height_mm": 850,
+      "weight_kg": 62,
+      "qty": 24,
+      "allow_rotate": ["yaw"],
+      "stackable": true,
+      "max_layers": 3
+    },
+    {
+      "sku": "TBL-180",
+      "name": "Dining Table Carton",
+      "length_mm": 1800,
+      "width_mm": 900,
+      "height_mm": 180,
+      "weight_kg": 48,
+      "qty": 20,
+      "allow_rotate": ["yaw"],
+      "stackable": true,
+      "max_layers": 6
+    },
+    {
+      "sku": "CHR-70",
+      "name": "Accent Armchair Box",
+      "length_mm": 700,
+      "width_mm": 700,
+      "height_mm": 750,
+      "weight_kg": 21,
+      "qty": 32,
+      "allow_rotate": ["yaw"],
+      "stackable": true,
+      "max_layers": 3
+    }
+  ]
+}
