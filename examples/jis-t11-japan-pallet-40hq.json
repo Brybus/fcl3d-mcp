@@ -1,0 +1,20 @@
+{
+  "space": "PALLET_2STAGE_40HQ",
+  "objective": "min_containers",
+  "lang": "en",
+  "items": [
+    {
+      "sku": "JP-CARTON-550",
+      "name": "Japan Export Carton (550x550x400mm for JIS T11 1100x1100mm pallet)",
+      "length_mm": 550,
+      "width_mm": 550,
+      "height_mm": 400,
+      "weight_kg": 18,
+      "qty": 200,
+      "allow_rotate": ["yaw"],
+      "stackable": true,
+      "max_layers": 4,
+      "target_pallet_code": "JIS_T11"
+    }
+  ]
+}
