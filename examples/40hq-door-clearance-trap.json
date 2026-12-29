@@ -1,0 +1,31 @@
+{
+  "space": "40HQ",
+  "objective": "volume_first",
+  "lang": "en",
+  "items": [
+    {
+      "sku": "MACH-CRATE-262",
+      "name": "Tall CNC Enclosure Crate (262cm — exceeds 2587mm usable 40HQ door)",
+      "length_mm": 1800,
+      "width_mm": 1100,
+      "height_mm": 2620,
+      "weight_kg": 420,
+      "qty": 2,
+      "allow_rotate": ["yaw"],
+      "stackable": false,
+      "must_be_on_floor": true
+    },
+    {
+      "sku": "SPARE-BOX-STD",
+      "name": "Standard Spare Parts Carton",
+      "length_mm": 600,
+      "width_mm": 400,
+      "height_mm": 400,
+      "weight_kg": 22,
+      "qty": 40,
+      "allow_rotate": ["yaw"],
+      "stackable": true,
+      "max_layers": 5
+    }
+  ]
+}
