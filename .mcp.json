@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fcl3d": {
+      "type": "http",
+      "url": "https://mcp.fcl3d.com/mcp"
+    }
+  }
+}
