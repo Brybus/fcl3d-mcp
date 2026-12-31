@@ -27,7 +27,7 @@ jobs:
           curl -fsSL -O "https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}/${ARCHIVE}.sigstore.json"
           cosign verify-blob \
             --certificate-identity-regexp "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@.*" \
-            --certificate-issuer "https://token.actions.githubusercontent.com" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
             --bundle "${ARCHIVE}.sigstore.json" \
             "${ARCHIVE}"
           tar -xzf "${ARCHIVE}" mcp-publisher
