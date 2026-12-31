@@ -66,9 +66,9 @@ agy mcp add fcl3d --url https://mcp.fcl3d.com/mcp
 
 | Tool Name | Purpose | Verified Outputs |
 |---|---|---|
-| `fcl3d_pack_container` | Pack structured SKUs or raw Excel/CSV/chat packing lists into `20GP`, `40GP`, `40HQ`, `45HQ`, `40RH`, `US_53FT_DRY_VAN`, `EU_136M_TRAILER`, or `PALLET_2STAGE_40HQ`. | Container count, average volume utilization %, known gross weight, CoG status, `12/12` audit verdict, explicit unpacked reason codes (e.g., `DOOR_HEIGHT_EXCEEDED`, `PAYLOAD_EXCEEDED`), and read-only 3D `share_url`. |
-| `fcl3d_compare_containers` | Compare a cargo manifest side-by-side across multiple container/trailer types (default `20GP`, `40GP`, `40HQ`) with optional 24 t destination road limit. | Recommended equipment, container counts, utilization %, tail unused volume (`m³`), LCL advisory (`lcl_advisory`), and interactive 3D `share_url`. |
-| `fcl3d_parse_packing_list` | Parse bilingual (`EN` / `中文`) CSV, TSV, Markdown, or chat packing lists with mixed units (`mm/cm/m/in/ft`, `kg/lb/斤`) and `TBD` weights. | Canonical integer-mm and kg SKU rows, invalid rows, and amber confirmation flags (`weight_kg: null` is preserved — never silently set to `0`). |
+| `fcl3d_pack_container` | Pack structured SKUs or raw Excel/CSV/chat packing lists into `20GP`, `40GP`, `40HQ`, `45HQ`, `40RH`, `US_53FT_DRY_VAN`, `EU_136M_TRAILER`, `PALLET_2STAGE_40HQ`, or a custom rectangular crate via `custom_space` (standard packing only — no cut-list BOM). | Container count, average volume utilization %, known gross weight, CoG status, `12/12` audit verdict, explicit unpacked reason codes (e.g., `DOOR_HEIGHT_EXCEEDED`, `PAYLOAD_EXCEEDED`), and compact `v2` read-only 3D `share_url` (`v1` compatible). |
+| `fcl3d_compare_containers` | Compare a cargo manifest side-by-side across multiple container/trailer types or an optional `custom_space` crate (default `20GP`, `40GP`, `40HQ`; or `CUSTOM_CRATE`, `20GP`, `40HQ` when `custom_space` is provided) with optional 24 t destination road limit. | Recommended equipment, container counts, utilization %, tail unused volume (`m³`), LCL advisory (`lcl_advisory`), and compact interactive 3D `share_url`. |
+| `fcl3d_parse_packing_list` | Parse bilingual (`EN` / `中文`) CSV, TSV, Markdown, or chat packing lists with mixed units (`mm/cm/m/in/ft`, `kg/lb/斤`) and `TBD` weights. | Canonical integer-mm and kg SKU rows (ready to pass verbatim into `fcl3d_pack_container`), invalid rows, and amber confirmation flags (`weight_kg: null` is preserved — never silently set to `0`). |
 | `fcl3d_list_container_specs` | Return canonical ISO 668 shipping container, semi-trailer, and international pallet specifications. | Interior dimensions, door openings (`2597 mm` frame / `2587 mm` usable on 40HQ), 40RH airflow exclusions, tare, and payload limits. |
 
 ---
@@ -120,7 +120,7 @@ node scripts/client.mjs compare --file examples/lcl-vs-fcl-furniture.json
 # 4. Run 2-stage Japan JIS T11 (1100x1100mm) palletization into 40HQ
 node scripts/client.mjs pack --file examples/jis-t11-japan-pallet-40hq.json
 
-# 5. Parse messy bilingual packing list text directly
+# 5. Parse multi-format bilingual packing list text directly
 node scripts/client.mjs parse --text "Export Cabinet 120x70x85cm 62kg 24pcs; Glass Lamp 60x50x50cm TBD 12pcs"
 ```
 
