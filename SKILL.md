@@ -22,8 +22,9 @@ Use this skill whenever a user asks to calculate container loading plans, compar
 - **"Which container fits best?" / "Should I book LCL or 20GP/40HQ?"**
   - Call `fcl3d_compare_containers` (optionally set `road_limit_24t: true` for destination highway compliance).
   - Report recommended equipment, container count, volume utilization %, tail clearance, LCL advisory (`lcl_advisory`), and clickable `share_url`.
-- **Specific equipment check (40HQ door height, 40RH reefer airflow, US 53ft / EU 13.6m trailer, 2-stage EUR1/ISO2/US GMA/JIS T11 palletization)**
-  - Call `fcl3d_pack_container` with `space` set to `20GP | 40GP | 40HQ | 45HQ | 40RH | US_53FT_DRY_VAN | EU_136M_TRAILER | PALLET_2STAGE_40HQ` and `objective` set to `volume_first | stability_first | weight_balance_first | min_containers | lifo_first`.
+- **Specific equipment or custom crate check (40HQ door height, 40RH reefer airflow, US 53ft / EU 13.6m trailer, 2-stage EUR1/ISO2/US GMA/JIS T11 palletization, or custom wooden crate)**
+  - Call `fcl3d_pack_container` with `space` set to `20GP | 40GP | 40HQ | 45HQ | 40RH | US_53FT_DRY_VAN | EU_136M_TRAILER | PALLET_2STAGE_40HQ` (or omit `space` / set `CUSTOM_CRATE` and pass `custom_space: { length_mm, width_mm, height_mm, max_payload_kg, door_width_mm?, door_height_mm?, tare_kg?, name? }` — standard packing only, no cut-list BOM) and `objective` set to `volume_first | stability_first | weight_balance_first | min_containers | lifo_first`.
+  - Input validation runs before tier-limit checks and rejects unrecognized keys with field-level suggestions. Items returned by `fcl3d_parse_packing_list` can be passed verbatim to `fcl3d_pack_container` and `fcl3d_compare_containers`.
 - **Reference dimensions / payload limits lookup**
   - Call `fcl3d_list_container_specs` (`category`: `all | containers | trailers | pallets`).
 
