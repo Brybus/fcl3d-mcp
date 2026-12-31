@@ -66,9 +66,9 @@ agy mcp add fcl3d --url https://mcp.fcl3d.com/mcp
 
 | 工具名称 | 核心用途 | 返回的实测工程结果 |
 |---|---|---|
-| `fcl3d_pack_container` | 将结构化 SKU 或微信/Excel/CSV 原始货单排入 `20GP`、`40GP`、`40HQ`、`45HQ`、`40RH`、`US_53FT_DRY_VAN`、`EU_136M_TRAILER` 或 `PALLET_2STAGE_40HQ`。 | 所需柜数、平均容积率、已知毛重、重心可验证状态、`12/12` 安全核验结果、明确未装原因码（如 `DOOR_HEIGHT_EXCEEDED`、`PAYLOAD_EXCEEDED`）及只读 3D 分享链接 `share_url`。 |
-| `fcl3d_compare_containers` | 一键同单对比多款载具（默认 `20GP`、`40GP`、`40HQ`），支持勾选目的港 `24t` 公路参考限重。 | 推荐柜型、各方案柜数与容积率、尾端余量（`m³`）、LCL 拼箱建议（`lcl_advisory`）及推荐方案 3D 分享链接。 |
-| `fcl3d_parse_packing_list` | 解析中英混排 CSV/TSV/Markdown/聊天记录货单，自动换算 `mm/cm/m/in/ft` 与 `kg/lb/斤`，识别 `TBD` 缺失重量。 | 标准整数毫米与公斤 SKU 列表、异常行提示与标黄待确认计数（缺失重量保持 `null`，绝不静默填 `0`）。 |
+| `fcl3d_pack_container` | 将结构化 SKU 或微信/Excel/CSV 原始货单排入 `20GP`、`40GP`、`40HQ`、`45HQ`、`40RH`、`US_53FT_DRY_VAN`、`EU_136M_TRAILER`、`PALLET_2STAGE_40HQ` 或自定义出口木箱/矩形空间（`custom_space`，仅做标准装填计算，不含切板 BOM）。 | 所需柜数/箱数、平均容积率、已知毛重、重心可验证状态、`12/12` 安全核验结果、明确未装原因码（如 `DOOR_HEIGHT_EXCEEDED`、`PAYLOAD_EXCEEDED`）及紧凑 `v2` 只读 3D 分享链接 `share_url`（向后兼容 `v1`）。 |
+| `fcl3d_compare_containers` | 一键同单对比多款载具或可选 `custom_space` 木箱（默认 `20GP`、`40GP`、`40HQ`；传 `custom_space` 时默认 `CUSTOM_CRATE`、`20GP`、`40HQ`），支持勾选目的港 `24t` 公路参考限重。 | 推荐柜型、各方案柜数与容积率、尾端余量（`m³`）、LCL 拼箱建议（`lcl_advisory`）及紧凑推荐方案 3D 分享链接。 |
+| `fcl3d_parse_packing_list` | 解析中英混排 CSV/TSV/Markdown/聊天记录货单，自动换算 `mm/cm/m/in/ft` 与 `kg/lb/斤`，识别 `TBD` 缺失重量。 | 标准整数毫米与公斤 SKU 列表（可直接原样传给 `fcl3d_pack_container`）、异常行提示与标黄待确认计数（缺失重量保持 `null`，绝不静默填 `0`）。 |
 | `fcl3d_list_container_specs` | 查询内置 ISO 668 海运集装箱、欧美半挂车与四国国际标准托盘规格。 | 内径尺寸、柜门开口与可用门高（40HQ 门框 `2597 mm` / 可用 `2587 mm`）、冷柜风道净空、自重与最大载重。 |
 
 ---
